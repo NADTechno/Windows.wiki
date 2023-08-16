@@ -11,71 +11,71 @@ GodMode.{ED7BA470-8E54-465E-825C-99712043E01C}
 ### Run Commands 
 COMMAND	ACTIONS
 
-winver 	        Shows the OS information in your device
-dxdiag 	        Opens DirectX diagnostic tool
-msinfo32 	Opens System information window
-winhlp32	Opens Windows help
+* winver 	        Shows the OS information in your device
+* dxdiag 	        Opens DirectX diagnostic tool
+* msinfo32 	Opens System information window
+* winhlp32	Opens Windows help
 
 Administrator Tools
 This list contains the Run commands for administrator tools. These are system tools that help the administrator to authorize/revoke access system functionality and to perform maintenance tasks in the system.
 
 COMMAND	ACTIONS
-control admintools	Opens administrative tools window
-mdsched	                Executes memory diagnosis
-services.msc	        Open Windows services
-mmc	                Opens Microsoft management console root
-regedit	                Opens the Registry editor
-dfrgui	                Opens Windows disk defragmentation
-devmgmt.msc	        Opens the Device manager
-cleanmgr	        Opens the disk cleanup window
-perfmon	                Launches the performance monitor
-resmon	                Launches the resource monitor
-taskmgr	                Opens the Task manager
-launchtm	        Opens the Task manager
-diskmgmt.msc	        Opens the Disk management
-comexp.msc	        Opens Component services console
-azman.msc	        Opens the Authorization manager window
-compmgmt.msc	        Launches Computer management
-gpedit.msc 	        Opens the Local group policy editor (not available on systems running Windows home edition OS)
-secpol.msc	        Opens the Local security policy editor (not available on systems running Windows home edition OS)
-lusrmgr.msc	        Opens Local users and group window
-compmgmtlauncher	Launches Computer management
-certmgr.msc	        Opens Certificate manager console
-msdt	                Opens the Microsoft support diagnostic tool
-diskpart	        Launches the Disk partition in command prompt
-recdisc	                Launches Disk repair and recovery tool
-wmimgmt.msc	        Launches Windows Management instrumentation window
-wbemtest	        Launches Windows management instrumentation tester
-tpm.msc                Launches the TPM management window
-taskschd.msc	        Launches the Task scheduler
-control schedtasks	Launches the Task scheduler
-fsmgmt.msc	        Launches Shared folder management window
-rsop.msc	        Launches RsoP (Resultant Set of Policy)
+* control admintools	Opens administrative tools window
+* mdsched	                Executes memory diagnosis
+* services.msc	        Open Windows services
+* mmc	                Opens Microsoft management console root
+* regedit	                Opens the Registry editor
+* dfrgui	                Opens Windows disk defragmentation
+* devmgmt.msc	        Opens the Device manager
+* cleanmgr	        Opens the disk cleanup window
+* perfmon	                Launches the performance monitor
+* resmon	                Launches the resource monitor
+* taskmgr	                Opens the Task manager
+* launchtm	        Opens the Task manager
+* diskmgmt.msc	        Opens the Disk management
+* comexp.msc	        Opens Component services console
+* azman.msc	        Opens the Authorization manager window
+* compmgmt.msc	        Launches Computer management
+* gpedit.msc 	        Opens the Local group policy editor (not available on systems running Windows home edition OS)
+* secpol.msc	        Opens the Local security policy editor (not available on systems running Windows home edition OS)
+* lusrmgr.msc	        Opens Local users and group window
+* compmgmtlauncher	Launches Computer management
+* certmgr.msc	        Opens Certificate manager console
+* msdt	                Opens the Microsoft support diagnostic tool
+* diskpart	        Launches the Disk partition in command prompt
+* recdisc	                Launches Disk repair and recovery tool
+* wmimgmt.msc	        Launches Windows Management instrumentation window
+* wbemtest	        Launches Windows management instrumentation tester
+* tpm.msc                Launches the TPM management window
+* taskschd.msc	        Launches the Task scheduler
+* control schedtasks	Launches the Task scheduler
+* fsmgmt.msc	        Launches Shared folder management window
+* rsop.msc	        Launches RsoP (Resultant Set of Policy)
 _________________________
 
 COMMAND	ACTIONS
-calc 	        Opens the calculator
-cmd 	        Opens the command prompt
-powershell	Opens Windows powershell
-explorer	Opens the file explorer
-powershell_ise	Opens Windows powershell (ISE)
-wmplayer 	Opens the Windows media player
-snippingtool 	Opens the snipping tool application
-msaccess	Open Microsoft access
-outlook	        Opens Microsoft Outlook
-outlook /safe	Opens Outlook in safe mode
-notepad	        Opens Notepad application
-winword	        Opens Microsoft word
-word /safe	Open Microsoft word in safe mode
-powerpnt	Opens Microsoft powerpoint
-powerpoint /safe	Opens Microsoft powerpoint in safe mode
-excel	        Opens Microsoft excel
-excel /safe	Opens Microsoft excel in safe mode
-mspaint	        Opens Microsoft paint
-pbrush	        Opens Microsoft paint
-wordpad	        Opens Wordpad
-write	        Opens Wordpad
-mailto:	        Launches the default mail application
+* calc 	        Opens the calculator
+* cmd 	        Opens the command prompt
+* powershell	Opens Windows powershell
+* explorer	Opens the file explorer
+* powershell_ise	Opens Windows powershell (ISE)
+* wmplayer 	Opens the Windows media player
+* snippingtool 	Opens the snipping tool application
+* msaccess	Open Microsoft access
+* outlook	        Opens Microsoft Outlook
+* outlook /safe	Opens Outlook in safe mode
+* notepad	        Opens Notepad application
+* winword	        Opens Microsoft word
+* word /safe	Open Microsoft word in safe mode
+* powerpnt	Opens Microsoft powerpoint
+* powerpoint /safe	Opens Microsoft powerpoint in safe mode
+* excel	        Opens Microsoft excel
+* excel /safe	Opens Microsoft excel in safe mode
+* mspaint	        Opens Microsoft paint
+* pbrush	        Opens Microsoft paint
+* wordpad	        Opens Wordpad
+* write	        Opens Wordpad
+* mailto:	        Launches the default mail application
 =========================
 
 
@@ -84,74 +84,74 @@ The following listed Run commands provide quick access to settings and features 
 
 
 COMMAND	ACTIONS
-control 	        Opens the Control panel
-timedate.cpl	        Opens the time and date settings
-control mouse	        Opens the Mouse properties window
-main.cpl	        Opens the Mouse properties window
-main.cpl mouse	        Opens the Mouse properties window
-control keyboard	Opens Keyboard properties window
-main.cpl keyboard	Opens Keyboard properties window
-mmsys.cpl	        Opens the Sound Properties window
-control mmsys.cpl sounds	Opens the Sound control panel
-desk.cpl	        Opens the display setting window
-appwiz.cpl	        Opens Programs and features window
-filehistory	        Opens the file history window
-computerdefaults	Opens App defaults window in Settings
-control.exe /name microsoft.troubleshooting	Opens the troubleshooter panel in Settings
-control appwiz.cpl,,3	Launches App defaults and access window
-wscui.cpl	        Launches Windows security and maintenance window
-powercfg.cpl	        Opens the Power configuration window
-utilman	Opens the Accessibility setting window
-tabletpc.cpl	        Opens the Pen and touch settings window
+* control 	        Opens the Control panel
+* timedate.cpl	        Opens the time and date settings
+* control mouse	        Opens the Mouse properties window
+* main.cpl	        Opens the Mouse properties window
+* main.cpl mouse	        Opens the Mouse properties window
+* control keyboard	Opens Keyboard properties window
+* main.cpl keyboard	Opens Keyboard properties window
+* mmsys.cpl	        Opens the Sound Properties window
+* control mmsys.cpl sounds	Opens the Sound control panel
+* desk.cpl	        Opens the display setting window
+* appwiz.cpl	        Opens Programs and features window
+* filehistory	        Opens the file history window
+* computerdefaults	Opens App defaults window in Settings
+* control.exe /name microsoft.troubleshooting	Opens the troubleshooter panel in Settings
+* control appwiz.cpl,,3	Launches App defaults and access window
+* wscui.cpl	        Launches Windows security and maintenance window
+* powercfg.cpl	        Opens the Power configuration window
+* utilman	Opens the Accessibility setting window
+* tabletpc.cpl	        Opens the Pen and touch settings window
 ===================================
 
 Windows Update and Restore Commands
 
 COMMAND	ACTIONS
-rstrui	        Opens System restore window
-sdclt	        Opens Windows backup 
-wusa	        Windows update standalone installer details
-slui	        Opens Windows activation panel
-systemreset	Launches Windows system reset
-recoverydrive	Launches the Recovery media window
+* rstrui	        Opens System restore window
+* sdclt	        Opens Windows backup 
+* wusa	        Windows update standalone installer details
+* slui	        Opens Windows activation panel
+* systemreset	Launches Windows system reset
+* recoverydrive	Launches the Recovery media window
 
 =================================
 System Setting Commands
 
 COMMAND	ACTIONS
-msconfig 	                Opens the System configuration window
-sysdm.cpl	                Opens System Properties window
-systempropertieshardware	Opens System Properties hardware window
-systempropertiesadvanced	Opens System Properties advanced window
-systempropertiescomputername	Opens System Properties PC name window
-systempropertiesprotection	Opens System Properties protection window
-systempropertiesremote	Opens System Properties remote assistance window
-systempropertiesdataexecutionprevention	Manage data execution prevention settings
-systempropertiesperformance	Launches the Performance options window
-mblctr	Opens Windows mobility centre
-control folders	Opens the file explorer settings
-verifier	        Runs the Windows driver verifier
-control appwiz.cpl,,2   	Opens Windows features window
-optionalfeatures	Opens Windows features window
-control access.cpl     	Opens ease of access center
-eventvwr	        Opens the event viewer
-rekeywiz	        Opens the File encryption setting window
-odbcconf	        Launches ODBC config information window
-odbcad32	        Opens the ODBC Data source administrator panel
+* msconfig 	                Opens the System configuration window
+* sysdm.cpl	                Opens System Properties window
+* systempropertieshardware	Opens System Properties hardware window
+* systempropertiesadvanced	Opens System Properties advanced window
+* systempropertiescomputername	Opens System Properties PC name window
+* systempropertiesprotection	Opens System Properties protection window
+* systempropertiesremote	Opens System Properties remote assistance window
+* systempropertiesdataexecutionprevention	Manage data execution prevention settings
+* systempropertiesperformance	Launches the Performance options window
+* mblctr	Opens Windows mobility centre
+* control folders	Opens the file explorer settings
+* verifier	        Runs the Windows driver verifier
+* control appwiz.cpl,,2   	Opens Windows features window
+* optionalfeatures	Opens Windows features window
+* control access.cpl     	Opens ease of access center
+* eventvwr	        Opens the event viewer
+* rekeywiz	        Opens the File encryption setting window
+* odbcconf	        Launches ODBC config information window
+* odbcad32	        Opens the ODBC Data source administrator panel
 
 Device Management Commands
 
 COMMAND	ACTIONS
-devicepairingwizard        	Launches Device pairing window
-hdwwiz	        Opens Add hardware wizard
-hdwwiz.cpl	Opens the Device manager
-wfs	        Launches the Windows fax and scan
-tpminit manage 	        Manages the TPM security hardware
-control printers	Opens the printer connection panel
-printbrmui	        Opens Printer migration tool (not available for devices having Windows Home edition)
-joy.cpl	        Opens the game controllers window
-sndvol        	Opens the volume control panel
-mmsys.cpl	Opens the sound configuration panel
+* devicepairingwizard        	Launches Device pairing window
+* hdwwiz	        Opens Add hardware wizard
+* hdwwiz.cpl	Opens the Device manager
+* wfs	        Launches the Windows fax and scan
+* tpminit manage 	        Manages the TPM security hardware
+* control printers	Opens the printer connection panel
+* printbrmui	        Opens Printer migration tool (not available for devices having Windows Home edition)
+* joy.cpl	        Opens the game controllers window
+* sndvol        	Opens the volume control panel
+* mmsys.cpl	Opens the sound configuration panel
 ========================================================================
 
 Network Commands
