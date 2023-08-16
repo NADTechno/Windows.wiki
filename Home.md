@@ -157,68 +157,68 @@ COMMAND	ACTIONS
 Network Commands
 
 COMMAND	ACTIONS
-%logonserver%	        Opens the Network server path
-wf.msc	                Opens Windows defender with firewall
-inetcpl.cpl	        Opens Internet properties window
-firewall.cpl	        Opens Windows firewall
-cliconfg	        Client configuration utility
-netstat	                View active connections in network
-iscsicpl	        Opens the Microsoft iscsi initiator tool
-ftp	                Executes the ftp command
-control appwiz.cpl,,1   	Install applications from the network
-nslookup	        Queries the DNS to obtain IP address
-mobsync	                        Launches the Sync center window
-mstsc	                        Launches the Remote desktop connection
-control netconnections	Opens the Network connections window 
+* %logonserver%	        Opens the Network server path
+* wf.msc	                Opens Windows defender with firewall
+* inetcpl.cpl	        Opens Internet properties window
+* firewall.cpl	        Opens Windows firewall
+* cliconfg	        Client configuration utility
+* netstat	                View active connections in network
+* iscsicpl	        Opens the Microsoft iscsi initiator tool
+* ftp	                Executes the ftp command
+* control appwiz.cpl,,1   	Install applications from the network
+* nslookup	        Queries the DNS to obtain IP address
+* mobsync	                        Launches the Sync center window
+* mstsc	                        Launches the Remote desktop connection
+* control netconnections	Opens the Network connections window 
 
 ===========================================
 
 Display/System Personalization Commands
 
 COMMAND	ACTIONS
-control color	        Opens the Personalization window in Settings
-control desktop        	Opens the Personalization window in Settings
-colorcpl	        Opens the Color management window
-desk.cpl	        Opens the display settings
-fonts	                Opens the Fonts folder
-control fonts	        Opens the Fonts folder
-dccw	        Opens the display color calibration window
-cttune        	Opens the Clear type text tuner
-dpiscaling	Opens the display resolution setting
-control.exe /name Microsoft.TaskbarandStartMenu	Opens the Taskbar settings window
-displayswitch        	Opens the Display projection menu
+* control color	        Opens the Personalization window in Settings
+* control desktop        	Opens the Personalization window in Settings
+* colorcpl	        Opens the Color management window
+* desk.cpl	        Opens the display settings
+* fonts	                Opens the Fonts folder
+* control fonts	        Opens the Fonts folder
+* dccw	        Opens the display color calibration window
+* cttune        	Opens the Clear type text tuner
+* dpiscaling	Opens the display resolution setting
+* control.exe /name Microsoft.TaskbarandStartMenu	Opens the Taskbar settings window
+* displayswitch        	Opens the Display projection menu
 
 ============================
 
 File Explorer Commands
 
 COMMAND	ACTIONS
-\	                Opens the system volume
-<drive name>: [eg: C:]	Opens the drive directory
-debug	                Opens the debug folder
-wab	                Opens the Contacts folder
-%systemdrive% 	        Opens the system drive
-%systemroot%	        Opens the system drive
-%homedrive%	        Opens the system drive
-%homepath%	        Opens the file explorer home
-%windir%	        Opens the Windows folder
-%appdata%	        Opens the application data folder in the system drive
-%commonprogramfiles%	Opens the Common files folder
-%programfiles% 	        Opens ProgramFiles Folder in the system drive
-%allusersprofile%	Opens Program Data folder in the system drive
-%temp%	                Opens the temp folder
-%userprofile%	        Opens the User profile folder
-migwiz	                Opens the Windows easy transfer folder
-dpapimig	        Opens the Protected content migration window
-shrpubw	                Launches Shared folder wizard
+1. \	                Opens the system volume
+1. <drive name>: [eg: C:]	Opens the drive directory
+1. debug	                Opens the debug folder
+1. wab	                Opens the Contacts folder
+1. %systemdrive% 	        Opens the system drive
+1. %systemroot%	        Opens the system drive
+1. %homedrive%	        Opens the system drive
+1. %homepath%	        Opens the file explorer home
+1. %windir%	        Opens the Windows folder
+1. %appdata%	        Opens the application data folder in the system drive
+1. %commonprogramfiles%	Opens the Common files folder
+1. %programfiles% 	        Opens ProgramFiles Folder in the system drive
+1. %allusersprofile%	Opens Program Data folder in the system drive
+1. %temp%	                Opens the temp folder
+1. %userprofile%	        Opens the User profile folder
+1. migwiz	                Opens the Windows easy transfer folder
+1. dpapimig	        Opens the Protected content migration window
+1. shrpubw	                Launches Shared folder wizard
 =============================================================================
 User Account Commands
 
-netplwiz	                                Launches the User account control panel
-control userpasswords2	                        Launches the User account control panel
-control.exe /name Microsoft.UserAccounts	Opens User account panel
-useraccountcontrolsettings	                Opens the UAC
-credwiz	                                        Launch credentials backup/restore
+* netplwiz	                                Launches the User account control panel
+* control userpasswords2	                        Launches the User account control panel
+* control.exe /name Microsoft.UserAccounts	Opens User account panel
+* useraccountcontrolsettings	                Opens the UAC
+* credwiz	                                        Launch credentials backup/restore
 ==============================================================================
 
 
@@ -226,33 +226,33 @@ Miscellaneous Commands
 
 
 COMMAND	ACTIONS
-logoff	                        Logs off the user from the device
-shutdown	                Shuts down the system
-iexpress	                Opens the iexpress wizard
-sigverif	                Executes the file signature verifier
-flashplayerapp (outdated)	Opens Flash player settings
-telephon.cpl	                Opens the Location information window
-dialer	                        Opens the phone dialer
-bootim	                        Open boot options
-charmap	                        Opens the character map
-eudcedit                        Opens the Private character editor for character map
-comp	                        Compare files command
-tabtip                                Opens the on-screen keyboard
-osk                                Opens the on-screen keyboard
-wscript	                        Opens Windows script hosting settings
-tabcal	                                Opens the digitizer calibration tool
-wsreset	                        Resets Windows store without deleting applications
-wabmig	                        Import contacts to Windows
-magnify	                Opens Windows magnifier
-isoburn	                        Windows disk image burner usage
-printui	                        Manage printer user interface settings
-fxscover	        Opens fax cover page editor
-lpksetup	Launches the Language pack installer
-regsvr32	Registers DLLs in Windows
-psr	        Launches the screen/step recorder 
-wiaacmgr	Opens Scanner
-intl.cpl	Opens the Region settings window
-narrator	Opens the Narrator settings
-dvdplay        	Plays the dvd from Windows media player
+* logoff	                        Logs off the user from the device
+* shutdown	                Shuts down the system
+* iexpress	                Opens the iexpress wizard
+* sigverif	                Executes the file signature verifier
+* flashplayerapp (outdated)	Opens Flash player settings
+* telephon.cpl	                Opens the Location information window
+* dialer	                        Opens the phone dialer
+* bootim	                        Open boot options
+* charmap	                        Opens the character map
+* eudcedit                        Opens the Private character editor for character map
+* comp	                        Compare files command
+* tabtip                                Opens the on-screen keyboard
+* osk                                Opens the on-screen keyboard
+* wscript	                        Opens Windows script hosting settings
+* tabcal	                                Opens the digitizer calibration tool
+* wsreset	                        Resets Windows store without deleting applications
+* wabmig	                        Import contacts to Windows
+* magnify	                Opens Windows magnifier
+* isoburn	                        Windows disk image burner usage
+* printui	                        Manage printer user interface settings
+* fxscover	        Opens fax cover page editor
+* lpksetup	Launches the Language pack installer
+* regsvr32	Registers DLLs in Windows
+* psr	        Launches the screen/step recorder 
+* wiaacmgr	Opens Scanner
+* intl.cpl	Opens the Region settings window
+* narrator	Opens the Narrator settings
+* dvdplay        	Plays the dvd from Windows media player
 
 =============================================================
